@@ -415,6 +415,11 @@ def create_app():
     app.register_blueprint(ai_bp)
     app.register_blueprint(ecourts_bp)
 
+    @app.route('/')
+    def home():
+        return "Flask is running 🚀"
+
+
     return app
 
 

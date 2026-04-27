@@ -43,5 +43,557 @@
     "firm_id": 2,
     "firm_name": "ABCD",
     "timestamp": "2026-04-15T13:31:48.106940"
+  },
+  "aaf13329-f002-494e-9189-5187ebef7997": {
+    "original_name": "Client_power_of_attorney_generated (1).docx",
+    "filename": "aaf13329-f002-494e-9189-5187ebef7997.docx",
+    "document_type": "gift_deed",
+    "subtype": "",
+    "stored_fields": [
+      {
+        "hint": "Select the date on which the gift deed is executed",
+        "label": "Execution Date",
+        "name": "execution_date",
+        "required": true,
+        "type": "date"
+      },
+      {
+        "hint": "Enter city where deed is executed",
+        "label": "Execution Place (City)",
+        "name": "execution_place",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "fields": [
+          {
+            "hint": "Enter full legal name of donor",
+            "label": "Donor Name",
+            "name": "name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter age in years",
+            "label": "Age",
+            "name": "age",
+            "required": true,
+            "type": "number"
+          },
+          {
+            "hint": "Enter occupation",
+            "label": "Occupation",
+            "name": "occupation",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter complete residential address",
+            "label": "Address",
+            "name": "address",
+            "required": true,
+            "type": "textarea"
+          },
+          {
+            "hint": "Enter PAN (ABCDE1234F)",
+            "label": "PAN Number",
+            "name": "pan",
+            "type": "text",
+            "validation": "pan"
+          },
+          {
+            "hint": "Enter 12-digit Aadhaar number",
+            "label": "Aadhaar Number",
+            "name": "aadhaar",
+            "type": "text",
+            "validation": "aadhaar"
+          },
+          {
+            "hint": "Enter donor's ownership percentage",
+            "label": "Ownership Share (%)",
+            "name": "share",
+            "required": true,
+            "type": "percentage"
+          }
+        ],
+        "label": "Donor Details",
+        "name": "donor_details",
+        "repeatable": true,
+        "required": true,
+        "type": "group"
+      },
+      {
+        "fields": [
+          {
+            "hint": "Enter full legal name of donee",
+            "label": "Donee Name",
+            "name": "name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter age in years",
+            "label": "Age",
+            "name": "age",
+            "required": true,
+            "type": "number"
+          },
+          {
+            "hint": "Enter occupation",
+            "label": "Occupation",
+            "name": "occupation",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter complete residential address",
+            "label": "Address",
+            "name": "address",
+            "required": true,
+            "type": "textarea"
+          },
+          {
+            "hint": "Enter PAN (ABCDE1234F)",
+            "label": "PAN Number",
+            "name": "pan",
+            "type": "text",
+            "validation": "pan"
+          },
+          {
+            "hint": "Enter 12-digit Aadhaar number",
+            "label": "Aadhaar Number",
+            "name": "aadhaar",
+            "type": "text",
+            "validation": "aadhaar"
+          },
+          {
+            "hint": "Enter share being gifted to this donee",
+            "label": "Gift Share (%)",
+            "name": "share",
+            "required": true,
+            "type": "percentage"
+          },
+          {
+            "hint": "Enter guardian name if donee is minor",
+            "label": "Guardian Name",
+            "name": "guardian_name",
+            "show_if": "age < 18",
+            "type": "text"
+          },
+          {
+            "hint": "Enter guardian's relationship to the minor donee",
+            "label": "Guardian Relationship",
+            "name": "guardian_relationship",
+            "show_if": "age < 18",
+            "type": "text"
+          },
+          {
+            "hint": "Confirm guardian accepts the gift on behalf of the minor donee",
+            "label": "Guardian Accepts on Behalf of Minor",
+            "name": "guardian_acceptance",
+            "show_if": "age < 18",
+            "type": "boolean"
+          }
+        ],
+        "label": "Donee Details",
+        "name": "donee_details",
+        "repeatable": true,
+        "required": true,
+        "type": "group"
+      },
+      {
+        "hint": "Select relationship between donor and donee",
+        "label": "Relationship between Donor and Donee",
+        "name": "relationship",
+        "options": [
+          "Father",
+          "Mother",
+          "Brother",
+          "Sister",
+          "Spouse",
+          "Other"
+        ],
+        "required": true,
+        "type": "dropdown"
+      },
+      {
+        "hint": "Select nature of gift",
+        "label": "Nature of Gift",
+        "name": "gift_nature",
+        "options": [
+          "Voluntary",
+          "Without Consideration"
+        ],
+        "required": true,
+        "type": "dropdown"
+      },
+      {
+        "default": "Without any monetary consideration",
+        "hint": "Gift is made without monetary consideration",
+        "label": "Consideration",
+        "name": "consideration",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Select possession transfer status",
+        "label": "Possession Status",
+        "name": "possession_status",
+        "options": [
+          "Given",
+          "Will be Given"
+        ],
+        "required": true,
+        "type": "radio"
+      },
+      {
+        "hint": "Confirm donee acceptance",
+        "label": "Accepted by Donee",
+        "name": "acceptance",
+        "required": true,
+        "type": "boolean"
+      },
+      {
+        "hint": "Confirm donor declares the gift is irrevocable except as permitted by law",
+        "label": "Donor Waives Right to Revoke Gift",
+        "name": "revocation_waiver",
+        "required": true,
+        "type": "boolean"
+      },
+      {
+        "hint": "State whether the property is free from liens, charges, mortgages, or disputes",
+        "label": "Encumbrance Status",
+        "name": "encumbrance_status",
+        "options": [
+          "Free from Encumbrances",
+          "Existing Encumbrances Disclosed"
+        ],
+        "required": true,
+        "type": "radio"
+      },
+      {
+        "hint": "Provide details of any mortgage, charge, lien, litigation, or other encumbrance",
+        "label": "Encumbrance Details",
+        "name": "encumbrance_details",
+        "show_if": "encumbrance_status == 'Existing Encumbrances Disclosed'",
+        "type": "textarea"
+      },
+      {
+        "hint": "Specify who will bear stamp duty and registration charges",
+        "label": "Stamp Duty and Registration Expenses Borne By",
+        "name": "stamp_duty_borne_by",
+        "options": [
+          "Donee",
+          "Donor",
+          "Shared",
+          "Other"
+        ],
+        "required": true,
+        "type": "dropdown"
+      },
+      {
+        "hint": "Describe the arrangement if expenses are borne by someone else",
+        "label": "Other Expense Arrangement",
+        "name": "stamp_duty_borne_by_other",
+        "show_if": "stamp_duty_borne_by == 'Other'",
+        "type": "text"
+      },
+      {
+        "hint": "Enter current market value of property",
+        "label": "Market Value",
+        "name": "market_value",
+        "required": true,
+        "type": "currency"
+      },
+      {
+        "hint": "Select property type",
+        "label": "Property Type",
+        "name": "property_type",
+        "options": [
+          "Flat",
+          "Land",
+          "House",
+          "Commercial"
+        ],
+        "required": true,
+        "type": "dropdown"
+      },
+      {
+        "hint": "Enter flat/property number",
+        "label": "Property Number",
+        "name": "property_number",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter floor number if applicable",
+        "label": "Floor Number",
+        "name": "floor_number",
+        "type": "text"
+      },
+      {
+        "hint": "Enter building or society name",
+        "label": "Building Name",
+        "name": "building_name",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter survey or plot number",
+        "label": "Survey Number",
+        "name": "survey_number",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter CTS or city survey number for urban properties",
+        "label": "CTS Number / City Survey Number",
+        "name": "cts_number",
+        "type": "text"
+      },
+      {
+        "hint": "Enter Gat number if applicable",
+        "label": "Gat Number",
+        "name": "gat_number",
+        "type": "text"
+      },
+      {
+        "hint": "Enter area and city",
+        "label": "Location",
+        "name": "location",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter district name",
+        "label": "District",
+        "name": "district",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter taluka name",
+        "label": "Taluka",
+        "name": "taluka",
+        "type": "text"
+      },
+      {
+        "hint": "Enter village name",
+        "label": "Village",
+        "name": "village",
+        "type": "text"
+      },
+      {
+        "hint": "Enter area in square feet",
+        "label": "Area (sq ft)",
+        "name": "flat_area",
+        "required": true,
+        "type": "number"
+      },
+      {
+        "hint": "Enter terrace area if applicable",
+        "label": "Terrace Area",
+        "name": "terrace_area",
+        "type": "number"
+      },
+      {
+        "hint": "Enter parking details if any",
+        "label": "Parking Details",
+        "name": "parking_details",
+        "type": "text"
+      },
+      {
+        "hint": "Describe ownership and acquisition",
+        "label": "Ownership Description",
+        "name": "ownership_description",
+        "required": true,
+        "type": "textarea"
+      },
+      {
+        "hint": "Specify how the donor acquired title to the property",
+        "label": "Mode of Acquisition",
+        "name": "mode_of_acquisition",
+        "options": [
+          "Sale Deed",
+          "Inheritance",
+          "Gift Deed",
+          "Partition",
+          "Court Order",
+          "Other"
+        ],
+        "required": true,
+        "type": "dropdown"
+      },
+      {
+        "hint": "Describe the mode of acquisition if not listed",
+        "label": "Other Mode of Acquisition",
+        "name": "mode_of_acquisition_other",
+        "show_if": "mode_of_acquisition == 'Other'",
+        "type": "text"
+      },
+      {
+        "hint": "Select original acquisition date",
+        "label": "Acquisition Date",
+        "name": "acquisition_date",
+        "required": true,
+        "type": "date"
+      },
+      {
+        "hint": "Enter deed registration number",
+        "label": "Registration Number",
+        "name": "registration_number",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Enter sub-registrar office name",
+        "label": "Sub-Registrar Office",
+        "name": "sub_registrar",
+        "required": true,
+        "type": "text"
+      },
+      {
+        "hint": "Summarize the full property schedule including locality, village, taluka, district, and identifying numbers",
+        "label": "Schedule of Property",
+        "name": "schedule_of_property",
+        "required": true,
+        "type": "textarea"
+      },
+      {
+        "hint": "Enter eastern boundary",
+        "label": "Boundary East",
+        "name": "boundary_east",
+        "type": "text"
+      },
+      {
+        "hint": "Enter western boundary",
+        "label": "Boundary West",
+        "name": "boundary_west",
+        "type": "text"
+      },
+      {
+        "hint": "Enter northern boundary",
+        "label": "Boundary North",
+        "name": "boundary_north",
+        "type": "text"
+      },
+      {
+        "hint": "Enter southern boundary",
+        "label": "Boundary South",
+        "name": "boundary_south",
+        "type": "text"
+      },
+      {
+        "hint": "Confirm donee understands possible tax consequences where the gift is not exempt under the Income Tax Act",
+        "label": "Donee Acknowledges Tax Implications",
+        "name": "donee_tax_acknowledgement",
+        "show_if": "relationship == 'Other'",
+        "type": "boolean"
+      },
+      {
+        "hint": "Indicate whether any party is represented through a power of attorney",
+        "label": "Power of Attorney Involved",
+        "name": "poa_involved",
+        "required": true,
+        "type": "boolean"
+      },
+      {
+        "fields": [
+          {
+            "hint": "Select the party represented by the attorney holder",
+            "label": "Representing",
+            "name": "party_role",
+            "options": [
+              "Donor",
+              "Donee"
+            ],
+            "required": true,
+            "type": "dropdown"
+          },
+          {
+            "hint": "Enter full legal name of the power of attorney holder",
+            "label": "PoA Holder Name",
+            "name": "holder_name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter complete address of the power of attorney holder",
+            "label": "PoA Holder Address",
+            "name": "holder_address",
+            "required": true,
+            "type": "textarea"
+          },
+          {
+            "hint": "Enter registration or document number of the power of attorney",
+            "label": "PoA Registration Number",
+            "name": "poa_registration_number",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter date of registration of the power of attorney",
+            "label": "PoA Registration Date",
+            "name": "poa_registration_date",
+            "type": "date"
+          },
+          {
+            "hint": "Enter the registering office of the power of attorney",
+            "label": "PoA Sub-Registrar Office",
+            "name": "poa_sub_registrar",
+            "type": "text"
+          }
+        ],
+        "hint": "Enter details of each attorney holder acting for donor or donee",
+        "label": "Power of Attorney Details",
+        "name": "poa_details",
+        "repeatable": true,
+        "show_if": "poa_involved == true",
+        "type": "group"
+      },
+      {
+        "hint": "Confirm the donor has handed over the original title deeds and related documents to the donee",
+        "label": "Original Title Documents Handed Over",
+        "name": "original_documents_handed_over",
+        "required": true,
+        "type": "boolean"
+      },
+      {
+        "fields": [
+          {
+            "hint": "Enter full name of witness",
+            "label": "Witness Name",
+            "name": "name",
+            "required": true,
+            "type": "text"
+          },
+          {
+            "hint": "Enter address of witness",
+            "label": "Address",
+            "name": "address",
+            "required": true,
+            "type": "textarea"
+          }
+        ],
+        "label": "Witness Details",
+        "max": 2,
+        "min": 2,
+        "name": "witness_details",
+        "repeatable": true,
+        "required": true,
+        "type": "group"
+      },
+      {
+        "hint": "Enter any extra information you want to include in the document",
+        "label": "Additional Information",
+        "name": "additional_information_details",
+        "required": false,
+        "type": "textarea"
+      }
+    ],
+    "owner_username": "Admin",
+    "firm_id": 1,
+    "firm_name": "Default Firm",
+    "timestamp": "2026-04-27T11:51:10.733980"
   }
 }
